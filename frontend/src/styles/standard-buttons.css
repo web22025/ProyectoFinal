@@ -1,0 +1,294 @@
+/* 🎨 SISTEMA DE BOTONES ESTANDARIZADOS
+ * Archivo: standard-buttons.css
+ * Propósito: Centralizar todos los estilos de botones del sistema
+ * REGLA: NO modificar sin confirmar impacto
+ */
+
+/* ========================================
+   BOTONES PRINCIPALES DEL SISTEMA
+   ======================================== */
+
+/* Botón Primario - Acciones principales */
+.btn-standard-primary,
+.btn-primary.standard {
+    background: #007bff !important; 
+    border: 1px solid #007bff !important; 
+    color: white !important; 
+    padding: 8px 16px !important; 
+    border-radius: 4px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-standard-primary:hover,
+.btn-primary.standard:hover {
+    background: #0056b3 !important;
+    border-color: #0056b3 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Botón Success - Crear/Agregar/Guardar */
+.btn-standard-success,
+.btn-success.standard {
+    background: #28a745 !important; 
+    border: 1px solid #28a745 !important; 
+    color: white !important; 
+    padding: 8px 16px !important; 
+    border-radius: 4px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-standard-success:hover,
+.btn-success.standard:hover {
+    background: #1e7e34 !important;
+    border-color: #1e7e34 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Botón Danger - Eliminar/Acciones críticas */
+.btn-standard-danger,
+.btn-danger.standard {
+    background: #dc3545 !important; 
+    border: 1px solid #dc3545 !important; 
+    color: white !important; 
+    padding: 8px 16px !important; 
+    border-radius: 4px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-standard-danger:hover,
+.btn-danger.standard:hover {
+    background: #c82333 !important;
+    border-color: #c82333 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Botón Warning - Acciones de advertencia */
+.btn-standard-warning,
+.btn-warning.standard {
+    background: #ffc107 !important; 
+    border: 1px solid #ffc107 !important; 
+    color: #212529 !important; 
+    padding: 8px 16px !important; 
+    border-radius: 4px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-standard-warning:hover,
+.btn-warning.standard:hover {
+    background: #e0a800 !important;
+    border-color: #e0a800 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Botón Secondary - Cancelar/Acciones secundarias */
+.btn-standard-secondary,
+.btn-secondary.standard {
+    background: #6c757d !important; 
+    border: 1px solid #6c757d !important; 
+    color: white !important; 
+    padding: 8px 16px !important; 
+    border-radius: 4px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-standard-secondary:hover,
+.btn-secondary.standard:hover {
+    background: #5a6268 !important;
+    border-color: #5a6268 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* ========================================
+   BOTONES CON ICONOS ESTANDARIZADOS
+   ======================================== */
+
+/* Crear/Agregar con ícono + */
+.btn-add::before {
+    content: "+ ";
+    font-weight: bold;
+}
+
+/* Editar con ícono lápiz */
+.btn-edit::before {
+    content: "✏️ ";
+}
+
+/* Eliminar con ícono papelera */
+.btn-delete::before {
+    content: "🗑️ ";
+}
+
+/* Ver/Consultar con ícono ojo */
+.btn-view::before {
+    content: "👁️ ";
+}
+
+/* ========================================
+   TAMAÑOS ESPECIALES
+   ======================================== */
+
+/* Botones pequeños */
+.btn-sm.standard {
+    padding: 4px 8px !important;
+    font-size: 0.875rem !important;
+}
+
+/* Botones grandes */
+.btn-lg.standard {
+    padding: 12px 24px !important;
+    font-size: 1.125rem !important;
+}
+
+/* ========================================
+   ESTADOS ESPECIALES
+   ======================================== */
+
+/* Botones deshabilitados */
+.btn-standard-primary:disabled,
+.btn-standard-success:disabled,
+.btn-standard-danger:disabled,
+.btn-standard-warning:disabled,
+.btn-standard-secondary:disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+/* Botones en estado de carga */
+.btn-loading {
+    position: relative !important;
+    color: transparent !important;
+}
+
+.btn-loading::after {
+    content: "";
+    position: absolute !important;
+    width: 16px !important;
+    height: 16px !important;
+    top: 50% !important;
+    left: 50% !important;
+    margin-left: -8px !important;
+    margin-top: -8px !important;
+    border: 2px solid #ffffff !important;
+    border-radius: 50% !important;
+    border-top-color: transparent !important;
+    animation: btn-spin 1s ease-in-out infinite !important;
+}
+
+@keyframes btn-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ========================================
+   COMPATIBILIDAD CON BOOTSTRAP EXISTENTE
+   ======================================== */
+
+/* Mantener compatibilidad con Bootstrap pero aplicar estilos estándar */
+.btn.use-standard {
+    font-family: inherit !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    vertical-align: middle !important;
+    cursor: pointer !important;
+    user-select: none !important;
+    background-image: none !important;
+    border: 1px solid transparent !important;
+    padding: 8px 16px !important;
+    border-radius: 4px !important;
+    transition: all 0.2s ease !important;
+}
+
+/* ========================================
+   GRUPOS DE BOTONES
+   ======================================== */
+
+.btn-group-standard {
+    display: inline-flex !important;
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+}
+
+.btn-group-standard.vertical {
+    flex-direction: column !important;
+}
+
+.btn-group-standard.center {
+    justify-content: center !important;
+}
+
+.btn-group-standard.right {
+    justify-content: flex-end !important;
+}
+
+/* ========================================
+   RESPONSIVIDAD
+   ======================================== */
+
+@media (max-width: 768px) {
+    .btn-group-standard {
+        width: 100% !important;
+    }
+    
+    .btn-group-standard .btn-standard-primary,
+    .btn-group-standard .btn-standard-success,
+    .btn-group-standard .btn-standard-danger,
+    .btn-group-standard .btn-standard-warning,
+    .btn-group-standard .btn-standard-secondary {
+        flex: 1 !important;
+        min-width: 0 !important;
+    }
+}
+
+/* ========================================
+   CLASES AUXILIARES
+   ======================================== */
+
+/* Clase para migración gradual sin romper botones existentes */
+.migrate-to-standard {
+    transition: all 0.3s ease !important;
+}
+
+/* Clase temporal para identificar botones migrados */
+.migrated-button {
+    position: relative;
+}
+
+.migrated-button::after {
+    content: "✓";
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #28a745;
+    color: white;
+    font-size: 10px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    /* Remover esta clase después de migración completa */
+}

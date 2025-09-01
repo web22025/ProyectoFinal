@@ -1,0 +1,52 @@
+/* Minimal CSS for GestionMedica - Basic functional styles only */
+
+/* Loading spinner animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Basic responsive grid fixes */
+.gestion-medica-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+/* Ensure buttons are properly styled */
+.gestion-medica-button {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.gestion-medica-button:hover {
+  opacity: 0.9;
+}
+
+/* Basic card shadows */
+.gestion-medica-card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.gestion-medica-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .gestion-medica-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .gestion-medica-tabs {
+    flex-direction: column;
+  }
+  
+  .gestion-medica-tabs button {
+    margin-bottom: 4px;
+  }
+}

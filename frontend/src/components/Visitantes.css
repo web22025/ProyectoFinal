@@ -1,0 +1,359 @@
+/* Estilos específicos para el módulo de Gestión de Visitas */
+
+/* Contenedor principal */
+.visitantes-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+/* Título principal */
+.visitantes-title {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Pestañas mejoradas */
+.nav-tabs {
+  border-bottom: 2px solid #dee2e6;
+  margin-bottom: 1.5rem;
+}
+
+.nav-tabs .nav-link {
+  border: none;
+  color: #6c757d;
+  font-weight: 500;
+  padding: 12px 20px;
+  border-radius: 8px 8px 0 0;
+  transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #4e73df;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Campo de búsqueda mejorado */
+.search-input {
+  border-radius: 8px;
+  border: 2px solid #e3e6f0;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+/* Tabla de visitantes mejorada */
+.visitantes-table {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  border: none;
+}
+
+.visitantes-table thead th {
+  background: linear-gradient(135deg, #4e73df 0%, #5a67d8 100%);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  padding: 16px 12px;
+  border: none;
+  position: relative;
+}
+
+.visitantes-table thead th:first-child {
+  padding-left: 20px;
+}
+
+.visitantes-table thead th:last-child {
+  padding-right: 20px;
+}
+
+.visitantes-table tbody tr {
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.visitantes-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.visitantes-table tbody tr:hover {
+  background-color: #f1f3ff;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.visitantes-table tbody td {
+  padding: 16px 12px;
+  border: none;
+  vertical-align: middle;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.visitantes-table tbody td:first-child {
+  padding-left: 20px;
+  font-weight: 500;
+}
+
+.visitantes-table tbody td:last-child {
+  padding-right: 20px;
+}
+
+/* Etiquetas de autorización mejoradas */
+.badge-autorizado {
+  background-color: #28a745 !important;
+  color: white !important;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-pendiente {
+  background-color: #ff9800 !important;
+  color: white !important;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-no-autorizado {
+  background-color: #dc3545 !important;
+  color: white !important;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Botón Editar con estilo original pequeño */
+.btn-editar {
+  padding: 2px 6px !important;
+  font-size: 12px !important;
+  line-height: 1.2;
+  border-radius: 3px !important;
+}
+
+.btn-editar i {
+  font-size: 12px;
+}
+
+/* Botón Registrar Entrada mejorado */
+.btn-registrar-entrada {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(40, 167, 69, 0.3);
+}
+
+.btn-registrar-entrada:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.4);
+  color: white;
+}
+
+/* Botón Registrar Salida mejorado */
+.btn-registrar-salida {
+  background-color: #28a745;
+  border: none;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-registrar-salida:hover {
+  background-color: #1e7e34;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Mensaje de tabla vacía */
+.empty-message {
+  color: #6c757d;
+  font-style: italic;
+  padding: 40px 20px;
+}
+
+/* Spinner de carga mejorado */
+.loading-spinner {
+  color: #4e73df;
+}
+
+/* Modal mejorado */
+.modal-content {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #4e73df 0%, #5a67d8 100%);
+  color: white;
+  border-radius: 12px 12px 0 0;
+  border-bottom: none;
+  padding: 20px 24px;
+}
+
+.modal-title {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.modal-body {
+  padding: 24px;
+}
+
+.modal-footer {
+  border-top: 1px solid #e3e6f0;
+  padding: 16px 24px;
+  background-color: #f8f9fa;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Formulario mejorado */
+.form-label {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.form-control, .form-select {
+  border: 2px solid #e3e6f0;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+/* Botones del modal */
+.btn-modal-primary {
+  background-color: #4e73df;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-modal-primary:hover {
+  background-color: #4c63d2;
+  transform: translateY(-1px);
+}
+
+.btn-modal-secondary {
+  background-color: #6c757d;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-modal-secondary:hover {
+  background-color: #545b62;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .visitantes-table {
+    font-size: 12px;
+  }
+  
+  .visitantes-table thead th,
+  .visitantes-table tbody td {
+    padding: 8px 6px;
+  }
+  
+  .visitantes-table thead th:first-child,
+  .visitantes-table tbody td:first-child {
+    padding-left: 12px;
+  }
+  
+  .visitantes-table thead th:last-child,
+  .visitantes-table tbody td:last-child {
+    padding-right: 12px;
+  }
+  
+  .btn-editar {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+  
+  .nav-tabs .nav-link {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.table-responsive {
+  animation: fadeIn 0.5s ease;
+}
+
+/* Estados de visita */
+.estado-completada {
+  color: #28a745;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.estado-activa {
+  color: #ffc107;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+/* Mejoras para fechas */
+.fecha-entrada, .fecha-salida {
+  font-size: 13px;
+  color: #495057;
+  font-family: 'Courier New', monospace;
+}
